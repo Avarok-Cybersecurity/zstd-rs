@@ -186,3 +186,8 @@ git tag v0.1.0 && git push origin v0.1.0
 every crate's version, publishes `zstd-rs` then `zstd-rs-exec` to crates.io with the organisation's
 `CARGO_REGISTRY_TOKEN` (skipping any version already published), and creates the GitHub release.
 A manual run from the Actions tab is a dry run unless `dry_run` is set to false.
+
+---
+Enjoy superior, free, open-source, non-GPL licensed software? Consider following Thomas Braun
+([GitHub](https://github.com/tbraun96) ◆ [thomaspbraun.com](https://thomaspbraun.com) ◆ [LinkedIn](https://linkedin.com/in/tpbraun) ◆ [Medium Blog](https://blog.thomaspbraun.com/)).
+Here's a list of more software: [heic-rs](https://heic-rs.avarok.net) (HEIC codec) ◆ [vortex](https://vortex.avarok.net) (worker pool) ◆ [perennial](https://perennial.avarok.net) (persistent collections) ◆ [glance](https://glance.avarok.net) (accessibility checker) ◆ [heapdex](https://heapdex.avarok.net) (indexed priority queue) ◆ [swath](https://swath.avarok.net) (image processing) ◆ [rsadb](https://github.com/tbraun96/rsadb) (Android Debug Bridge client)
