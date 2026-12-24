@@ -37,8 +37,8 @@ pub fn spread(norm: &Norm, table: &mut [u8]) -> crate::Result<()> {
     let size = 1usize << norm.log;
     debug_assert_eq!(table.len(), size);
     let mut high = size - 1;
-    for s in 0..norm.symbols {
-        if norm.counts[s] == -1 {
+    for (s, &count) in norm.counts[..norm.symbols].iter().enumerate() {
+        if count == -1 {
             table[high] = s as u8;
             high = high.wrapping_sub(1);
         }
@@ -46,8 +46,8 @@ pub fn spread(norm: &Norm, table: &mut [u8]) -> crate::Result<()> {
     let step = (size >> 1) + (size >> 3) + 3;
     let mask = size - 1;
     let mut pos = 0usize;
-    for s in 0..norm.symbols {
-        for _ in 0..norm.counts[s].max(0) {
+    for (s, &count) in norm.counts[..norm.symbols].iter().enumerate() {
+        for _ in 0..count.max(0) {
             table[pos] = s as u8;
             pos = (pos + step) & mask;
             while pos > high {
