@@ -1,0 +1,16 @@
+name: Feature request
+description: A missing format feature, an API you need, or a target that should build.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: What you need
+      description: The API (signature if you have one) and the program it would enable.
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Does the reference zstd have it?
+      description: The RFC 8878 section or the C API it corresponds to, if any.

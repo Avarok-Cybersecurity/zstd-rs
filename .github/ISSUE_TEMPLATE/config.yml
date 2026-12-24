@@ -1,0 +1,7 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/Avarok-Cybersecurity/zstd-rs/security/advisories/new
+    about: >-
+      A panic, an out-of-bounds access, an output-cap overrun or a hang on untrusted input.
+      Please report these privately. See SECURITY.md.

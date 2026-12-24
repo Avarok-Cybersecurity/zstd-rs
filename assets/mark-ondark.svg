@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="zstd-rs">
+  <title>zstd-rs</title>
+  <path d="M8 13 H56" stroke="#9B87F5" stroke-width="7" stroke-linecap="round"/>
+  <path d="M18 51 H46" stroke="#9B87F5" stroke-width="7" stroke-linecap="round"/>
+  <path d="M56 13 L18 51" stroke="#fb923c" stroke-width="7" stroke-linecap="round"/>
+  <path d="M4 26 L10 32 L4 38" fill="none" stroke="#fb923c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 26 L54 32 L60 38" fill="none" stroke="#fb923c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

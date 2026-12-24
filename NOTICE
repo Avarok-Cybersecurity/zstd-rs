@@ -1,0 +1,27 @@
+zstd-rs is a Rust implementation of the Zstandard compression format as specified in
+RFC 8878 ("Zstandard Compression and the 'application/zstd' Media Type"): a compressor,
+a decompressor and dictionary support, licensed under either of MIT or Apache-2.0 at
+your option (LICENSE-MIT, LICENSE-APACHE).
+
+It is not affiliated with or endorsed by the Zstandard project or Meta Platforms, Inc.
+
+Reference material it uses:
+
+  * The encoder uses the compression level tables and size adjustment of the reference
+    implementation, zstd (https://github.com/facebook/zstd), which is dual-licensed
+    BSD-3-Clause / GPL-2.0.
+
+  * zstd-rs/tests/golden/ holds test vectors copied unmodified from the reference
+    repository (tag v1.5.7, directories tests/golden-*). They are redistributed under the
+    BSD-3-Clause terms; the copyright notice and licence text are in
+    zstd-rs/tests/golden/LICENSE-zstd-BSD-3-Clause. They are test inputs only: they ship in
+    the crate package under tests/ but are not compiled into the library.
+
+  * The reference C library is used as a development-only dependency (the zstd crate,
+    which builds it) for interoperability tests, differential fuzzing and benchmarks. It
+    is not a dependency of any published build: zstd-rs has no dependencies.
+
+ruzstd, brotli, brotli-decompressor, miniz_oxide and lz4_flex are benchmark baselines
+only (bench/, not published).
+
+The brand assets under assets/ are zstd-rs's own.
