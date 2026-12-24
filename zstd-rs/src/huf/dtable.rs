@@ -47,8 +47,8 @@ impl HufDTable {
             next += rank[w] << (w - 1);
         }
         let entries = &mut self.entries[..];
-        for s in 0..hw.symbols {
-            let w = hw.w[s] as usize;
+        for (s, &w) in hw.w[..hw.symbols].iter().enumerate() {
+            let w = w as usize;
             if w == 0 {
                 continue;
             }
