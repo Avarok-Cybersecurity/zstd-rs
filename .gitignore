@@ -27,6 +27,5 @@ vendor/
 .idea/
 .vscode/
 
-# Project site (site/build.mjs)
-site/dist/
-site/node_modules/
+# Project site (GeoHarness adapter project output)
+site-dist/

@@ -1,4 +1,4 @@
-# site/build.mjs reads this file (GeoHarness does not). Values the template cannot derive.
+# GeoHarness reads this file for its project generator (adapter project). Values the template cannot derive.
 # The published crate is a workspace member; the root Cargo.toml is a virtual workspace.
 manifest = "zstd-rs/Cargo.toml"
 contact = "contact@avarok.net"
@@ -6,20 +6,9 @@ docsDirs = ["docs"]
 docsDescription = "The {name} documentation: format support and interoperability with the reference {replaces.name} {replaces.version}, design notes, and the full benchmark tables."
 homeCards = ["How it works", "What this does not prove"]
 
-# zstd-rs replaces no crate. This names the reference implementation its frames interoperate with
-# and that the benchmarks compare against (README.md, docs/COMPAT.md).
-[replaces]
-name = "zstd"
-version = "1.5.7"
-license = "BSD-3-Clause OR GPL-2.0"
-
 [software]
 programmingLanguage = ["Rust", "WebAssembly"]
 applicationSubCategory = "Rust library"
-
-[accent]
-light = "#b03a0b"
-dark = "#fb923c"
 
 [hero]
 headline = "Zstandard in pure Rust. Frames interoperate with the reference {replaces.name}, both ways."
