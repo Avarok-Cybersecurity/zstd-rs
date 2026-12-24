@@ -1,0 +1,91 @@
+# site/build.mjs reads this file (GeoHarness does not). Values the template cannot derive.
+# The published crate is a workspace member; the root Cargo.toml is a virtual workspace.
+manifest = "zstd-rs/Cargo.toml"
+contact = "contact@avarok.net"
+docsDirs = ["docs"]
+docsDescription = "The {name} documentation: format support and interoperability with the reference {replaces.name} {replaces.version}, design notes, and the full benchmark tables."
+homeCards = ["How it works", "What this does not prove"]
+
+# zstd-rs replaces no crate. This names the reference implementation its frames interoperate with
+# and that the benchmarks compare against (README.md, docs/COMPAT.md).
+[replaces]
+name = "zstd"
+version = "1.5.7"
+license = "BSD-3-Clause OR GPL-2.0"
+
+[software]
+programmingLanguage = ["Rust", "WebAssembly"]
+applicationSubCategory = "Rust library"
+
+[accent]
+light = "#b03a0b"
+dark = "#fb923c"
+
+[hero]
+headline = "Zstandard in pure Rust. Frames interoperate with the reference {replaces.name}, both ways."
+lede = "A no_std, wasm32-ready Zstandard (RFC 8878) compressor and decompressor with dictionaries. Level-1 compression is 2.8-7× faster than ruzstd and decoding 1.6-3× faster (native, Apple M-series); the C library stays faster on large inputs. MIT OR Apache-2.0, no unsafe in the core."
+actions = [
+  { label = "Get started", href = "/#quick-start" },
+  { label = "See the benchmarks", href = "/#benchmarks" },
+]
+migration = [
+  "# Cargo.toml (the API is zstd-rs's own: see Quick start)",
+  " [dependencies]",
+  "- zstd = \"0.13\"",
+  "+ zstd-rs = \"0.1\"",
+]
+
+# Every number below is computed from bench/published/0.1.0.jsonl, which scripts/bench-tables.mjs
+# generates from the tables in docs/BENCHMARKS.md (one record per table cell).
+[[stats]]
+label = "faster level-1 compression than ruzstd"
+sub = "{ours} vs {theirs} µs per frame · chat, 49 messages · native arm64"
+from = { file = "bench/published/0.1.0.jsonl", key = "impl", where = { table = "native", class = "chat" }, metric = "compressUs", ours = "zstd-rs-1", theirs = "ruzstd-fastest", better = "lower" }
+
+[[stats]]
+label = "faster decoding than ruzstd"
+sub = "{ours} vs {theirs} µs per frame · the C library's level-3 chat frames"
+from = { file = "bench/published/0.1.0.jsonl", key = "impl", where = { table = "decode", class = "chat" }, metric = "decompressUs", ours = "zstd-rs decoding C-3", theirs = "ruzstd decoding C-3", better = "lower" }
+
+[[stats]]
+label = "on zstd's golden vectors"
+sub = "11 vectors from zstd v1.5.7 · decompression, errors and compression"
+value = "0 fail"
+
+[bench]
+file = "bench/published/0.1.0.jsonl"
+key = "impl"
+where = { table = "decode", class = "ws-json" }
+metric = "decompressUs"
+title = "Decoding identical frames: ws-json class, native arm64"
+caption = "The C library's level-3 frames of the ws-json class (9 messages), decoded on an Apple M-series machine; the C library is faster here. From the tables in docs/BENCHMARKS.md."
+unit = "microseconds per frame, lower is better"
+rows = [
+  { match = "zstd-rs decoding C-3", label = "zstd-rs 0.1.0", ours = true },
+  { match = "zstd-c-3", label = "zstd (C) 1.5.7", ours = false },
+  { match = "ruzstd decoding C-3", label = "ruzstd 0.8", ours = false },
+]
+
+[[nav]]
+label = "Docs"
+href = "/docs/"
+
+[[nav]]
+label = "Benchmarks"
+href = "/#benchmarks"
+
+[[nav]]
+label = "Compatibility"
+href = "/docs/compat/"
+
+[[nav]]
+label = "API"
+href = "{apiDocs}"
+
+[[nav]]
+label = "GitHub"
+href = "{repo}"
+
+[[nav]]
+label = "crates.io"
+href = "{registry}"

@@ -58,6 +58,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: bench/published matches the tables in docs/BENCHMARKS.md
+        run: node scripts/bench-tables.mjs --check
       - run: cargo build -p zstd-rs-wasm --release --target wasm32-unknown-unknown
       - name: The module must have no imports
         run: node scripts/check-wasm-imports.mjs target/wasm32-unknown-unknown/release/zstd_rs_wasm.wasm

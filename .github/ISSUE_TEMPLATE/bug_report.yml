@@ -1,0 +1,36 @@
+name: Bug report
+description: A wrong result, a panic, an interop failure with the C library, or a slowdown.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you ran, what you expected, and what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal program
+      description: The shortest `main` or test that shows it. Attach the input or frame as a file if needed.
+      render: rust
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: zstd-rs version or commit
+    validations:
+      required: true
+  - type: input
+    id: rustc
+    attributes:
+      label: rustc --version (or browser and engine for the wasm build)
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Behaviour of the C library (if known)
+      description: What `zstd` (CLI or library, with its version) does with the same input.

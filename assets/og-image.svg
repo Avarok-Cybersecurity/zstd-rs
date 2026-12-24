@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="zstd-rs: Zstandard (RFC 8878) in pure Rust">
+  <title>zstd-rs: Zstandard (RFC 8878) in pure Rust</title>
+  <rect width="1200" height="630" fill="#0c0a18"/>
+  <svg x="80" y="96" width="176" height="176" viewBox="0 0 64 64">
+    <path d="M8 13 H56" stroke="#9B87F5" stroke-width="7" stroke-linecap="round"/>
+    <path d="M18 51 H46" stroke="#9B87F5" stroke-width="7" stroke-linecap="round"/>
+    <path d="M56 13 L18 51" stroke="#fb923c" stroke-width="7" stroke-linecap="round"/>
+    <path d="M4 26 L10 32 L4 38" fill="none" stroke="#fb923c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M60 26 L54 32 L60 38" fill="none" stroke="#fb923c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="296" y="215" font-size="108" font-weight="700" fill="#f1eefb">zstd-rs</text>
+    <text x="80" y="362" font-size="44" font-weight="600" fill="#f1eefb">Zstandard (RFC 8878) in pure Rust</text>
+    <text x="80" y="420" font-size="30" fill="#b9b2cf">Compressor and decompressor, no_std, wasm32 with zero imports</text>
+    <text x="80" y="470" font-size="30" fill="#b9b2cf">Frames interoperate with the reference C zstd in both directions</text>
+    <text x="80" y="560" font-size="24" fill="#b9b2cf">MIT OR Apache-2.0 · github.com/Avarok-Cybersecurity/zstd-rs</text>
+  </g>
+</svg>

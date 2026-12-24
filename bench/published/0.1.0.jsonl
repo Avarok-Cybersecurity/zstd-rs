@@ -1,0 +1,163 @@
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"chat","n":49,"impl":"zstd-rs-1","ratio":0.856,"compressUs":5.2,"decompressUs":2.49,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"chat","n":49,"impl":"zstd-rs-3","ratio":0.851,"compressUs":5.5,"decompressUs":2.56,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"chat","n":49,"impl":"zstd-rs-3-dict","ratio":0.357,"compressUs":1.4,"decompressUs":0.54,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"chat","n":49,"impl":"zstd-rs-19-dict","ratio":0.345,"compressUs":25.1,"decompressUs":0.51,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"chat","n":49,"impl":"ruzstd-fastest","ratio":1.036,"compressUs":11,"decompressUs":0.85,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"chat","n":49,"impl":"ruzstd decoding zstd-rs-3 frames","ratio":0.851,"compressUs":5.5,"decompressUs":4.99,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"chat","n":49,"impl":"brotli-q1-w16","ratio":0.934,"compressUs":7,"decompressUs":8.39,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"chat","n":49,"impl":"brotli-q4-w18","ratio":0.803,"compressUs":20.2,"decompressUs":6.81,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"chat","n":49,"impl":"deflate-l1","ratio":0.829,"compressUs":5.7,"decompressUs":3.75,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"chat","n":49,"impl":"lz4_flex","ratio":0.936,"compressUs":0.4,"decompressUs":0.1,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ctrl","n":5,"impl":"zstd-rs-1","ratio":0.916,"compressUs":4.6,"decompressUs":1.48,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ctrl","n":5,"impl":"zstd-rs-3","ratio":0.914,"compressUs":4.8,"decompressUs":1.47,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ctrl","n":5,"impl":"zstd-rs-3-dict","ratio":0.355,"compressUs":1,"decompressUs":0.39,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ctrl","n":5,"impl":"zstd-rs-19-dict","ratio":0.339,"compressUs":18.9,"decompressUs":0.36,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ctrl","n":5,"impl":"ruzstd-fastest","ratio":1.094,"compressUs":10.4,"decompressUs":0.74,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ctrl","n":5,"impl":"ruzstd decoding zstd-rs-3 frames","ratio":0.914,"compressUs":4.8,"decompressUs":2.85,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ctrl","n":5,"impl":"brotli-q1-w16","ratio":0.977,"compressUs":6.2,"decompressUs":5.87,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ctrl","n":5,"impl":"brotli-q4-w18","ratio":0.848,"compressUs":17.3,"decompressUs":6.1,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ctrl","n":5,"impl":"deflate-l1","ratio":0.886,"compressUs":5.2,"decompressUs":2.27,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ctrl","n":5,"impl":"lz4_flex","ratio":0.931,"compressUs":0.3,"decompressUs":0.07,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"markdown","n":5,"impl":"zstd-rs-1","ratio":0.495,"compressUs":13.3,"decompressUs":5.09,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"markdown","n":5,"impl":"zstd-rs-3","ratio":0.482,"compressUs":14.7,"decompressUs":5.23,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"markdown","n":5,"impl":"zstd-rs-3-dict","ratio":0.416,"compressUs":11.1,"decompressUs":2.93,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"markdown","n":5,"impl":"zstd-rs-19-dict","ratio":0.375,"compressUs":180,"decompressUs":4.09,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"markdown","n":5,"impl":"ruzstd-fastest","ratio":0.623,"compressUs":26.1,"decompressUs":8.02,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"markdown","n":5,"impl":"ruzstd decoding zstd-rs-3 frames","ratio":0.482,"compressUs":14.8,"decompressUs":13.68,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"markdown","n":5,"impl":"brotli-q1-w16","ratio":0.521,"compressUs":20,"decompressUs":17.61,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"markdown","n":5,"impl":"brotli-q4-w18","ratio":0.461,"compressUs":49.8,"decompressUs":13.46,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"markdown","n":5,"impl":"deflate-l1","ratio":0.499,"compressUs":10.5,"decompressUs":7.43,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"markdown","n":5,"impl":"lz4_flex","ratio":0.647,"compressUs":2.3,"decompressUs":0.58,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ws-json","n":9,"impl":"zstd-rs-1","ratio":0.195,"compressUs":27.7,"decompressUs":9.38,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ws-json","n":9,"impl":"zstd-rs-3","ratio":0.196,"compressUs":34.1,"decompressUs":9.48,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ws-json","n":9,"impl":"zstd-rs-3-dict","ratio":0.185,"compressUs":44.6,"decompressUs":9.2,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ws-json","n":9,"impl":"zstd-rs-19-dict","ratio":0.173,"compressUs":2253,"decompressUs":9.59,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ws-json","n":9,"impl":"ruzstd-fastest","ratio":0.249,"compressUs":78.3,"decompressUs":36.85,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ws-json","n":9,"impl":"ruzstd decoding zstd-rs-3 frames","ratio":0.196,"compressUs":34.1,"decompressUs":36.47,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ws-json","n":9,"impl":"brotli-q1-w16","ratio":0.37,"compressUs":88.9,"decompressUs":68.52,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ws-json","n":9,"impl":"brotli-q4-w18","ratio":0.194,"compressUs":123.9,"decompressUs":31.79,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ws-json","n":9,"impl":"deflate-l1","ratio":0.238,"compressUs":23.9,"decompressUs":17.88,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"ws-json","n":9,"impl":"lz4_flex","ratio":0.328,"compressUs":6.8,"decompressUs":2.19,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-inc","n":30,"impl":"zstd-rs-1","ratio":0.811,"compressUs":6.3,"decompressUs":2.58,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-inc","n":30,"impl":"zstd-rs-3","ratio":0.804,"compressUs":6.4,"decompressUs":2.49,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-inc","n":30,"impl":"zstd-rs-3-dict","ratio":0.429,"compressUs":2.3,"decompressUs":0.98,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-inc","n":30,"impl":"zstd-rs-19-dict","ratio":0.411,"compressUs":35.6,"decompressUs":0.98,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-inc","n":30,"impl":"ruzstd-fastest","ratio":0.96,"compressUs":13.8,"decompressUs":1.18,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-inc","n":30,"impl":"ruzstd decoding zstd-rs-3 frames","ratio":0.804,"compressUs":6.7,"decompressUs":6.2,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-inc","n":30,"impl":"brotli-q1-w16","ratio":0.837,"compressUs":8.7,"decompressUs":9.81,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-inc","n":30,"impl":"brotli-q4-w18","ratio":0.755,"compressUs":22.2,"decompressUs":8.21,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-inc","n":30,"impl":"deflate-l1","ratio":0.749,"compressUs":7,"decompressUs":4.64,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-inc","n":30,"impl":"lz4_flex","ratio":0.905,"compressUs":0.6,"decompressUs":0.11,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-snap","n":3,"impl":"zstd-rs-1","ratio":0.129,"compressUs":56.8,"decompressUs":19.66,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-snap","n":3,"impl":"zstd-rs-3","ratio":0.122,"compressUs":66.9,"decompressUs":21.92,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-snap","n":3,"impl":"zstd-rs-3-dict","ratio":0.116,"compressUs":79.3,"decompressUs":23.94,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-snap","n":3,"impl":"zstd-rs-19-dict","ratio":0.108,"compressUs":6089.2,"decompressUs":24.82,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-snap","n":3,"impl":"ruzstd-fastest","ratio":0.151,"compressUs":181.4,"decompressUs":62.12,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-snap","n":3,"impl":"ruzstd decoding zstd-rs-3 frames","ratio":0.122,"compressUs":62.9,"decompressUs":60.55,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-snap","n":3,"impl":"brotli-q1-w16","ratio":0.474,"compressUs":355,"decompressUs":290.96,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-snap","n":3,"impl":"brotli-q4-w18","ratio":0.115,"compressUs":240.8,"decompressUs":64.63,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-snap","n":3,"impl":"deflate-l1","ratio":0.228,"compressUs":79.5,"decompressUs":61.42,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"yjs-snap","n":3,"impl":"lz4_flex","ratio":0.17,"compressUs":23,"decompressUs":6.69,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"file-chunk","n":18,"impl":"zstd-rs-1","ratio":0.932,"compressUs":95.2,"decompressUs":5.88,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"file-chunk","n":18,"impl":"zstd-rs-3","ratio":0.93,"compressUs":107.7,"decompressUs":4.84,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"file-chunk","n":18,"impl":"zstd-rs-3-dict","ratio":0.93,"compressUs":154,"decompressUs":4.99,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"file-chunk","n":18,"impl":"zstd-rs-19-dict","ratio":0.922,"compressUs":1791.9,"decompressUs":10.28,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"file-chunk","n":18,"impl":"ruzstd-fastest","ratio":0.937,"compressUs":556.3,"decompressUs":18.65,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"file-chunk","n":18,"impl":"ruzstd decoding zstd-rs-3 frames","ratio":0.93,"compressUs":106.8,"decompressUs":16.46,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"file-chunk","n":18,"impl":"brotli-q1-w16","ratio":0.949,"compressUs":294.7,"decompressUs":100.32,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"file-chunk","n":18,"impl":"brotli-q4-w18","ratio":0.93,"compressUs":322.6,"decompressUs":175.23,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"file-chunk","n":18,"impl":"deflate-l1","ratio":0.932,"compressUs":170.7,"decompressUs":125.05,"source":"docs/BENCHMARKS.md"}
+{"table":"v8","platform":"V8 (Node 22), wasm32-unknown-unknown","class":"file-chunk","n":18,"impl":"lz4_flex","ratio":0.944,"compressUs":10.9,"decompressUs":2.41,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"chat","n":49,"impl":"zstd-rs-1","ratio":0.856,"compressUs":4,"decompressUs":2.13,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"chat","n":49,"impl":"zstd-c-1","ratio":0.858,"compressUs":4,"decompressUs":2.13,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"chat","n":49,"impl":"zstd-rs-3","ratio":0.851,"compressUs":4.3,"decompressUs":2.21,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"chat","n":49,"impl":"zstd-c-3","ratio":0.851,"compressUs":4.2,"decompressUs":2.22,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"chat","n":49,"impl":"zstd-rs-3-dict","ratio":0.357,"compressUs":1,"decompressUs":0.5,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"chat","n":49,"impl":"zstd-c-3-dict","ratio":0.349,"compressUs":0.7,"decompressUs":0.34,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"chat","n":49,"impl":"zstd-rs-19-dict","ratio":0.345,"compressUs":17,"decompressUs":0.48,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"chat","n":49,"impl":"zstd-c-19-dict","ratio":0.354,"compressUs":19.8,"decompressUs":0.33,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"chat","n":49,"impl":"ruzstd-fastest","ratio":1.036,"compressUs":13.9,"decompressUs":0.65,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ctrl","n":5,"impl":"zstd-rs-1","ratio":0.916,"compressUs":3.5,"decompressUs":1.24,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ctrl","n":5,"impl":"zstd-c-1","ratio":0.919,"compressUs":3.9,"decompressUs":1.26,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ctrl","n":5,"impl":"zstd-rs-3","ratio":0.914,"compressUs":3.7,"decompressUs":1.25,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ctrl","n":5,"impl":"zstd-c-3","ratio":0.915,"compressUs":4,"decompressUs":1.25,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ctrl","n":5,"impl":"zstd-rs-3-dict","ratio":0.355,"compressUs":0.7,"decompressUs":0.38,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ctrl","n":5,"impl":"zstd-c-3-dict","ratio":0.351,"compressUs":0.5,"decompressUs":0.24,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ctrl","n":5,"impl":"zstd-rs-19-dict","ratio":0.339,"compressUs":12.6,"decompressUs":0.34,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ctrl","n":5,"impl":"zstd-c-19-dict","ratio":0.357,"compressUs":16.1,"decompressUs":0.21,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ctrl","n":5,"impl":"ruzstd-fastest","ratio":1.094,"compressUs":13.2,"decompressUs":0.55,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"markdown","n":5,"impl":"zstd-rs-1","ratio":0.495,"compressUs":9.7,"decompressUs":3.95,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"markdown","n":5,"impl":"zstd-c-1","ratio":0.494,"compressUs":6.9,"decompressUs":3.15,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"markdown","n":5,"impl":"zstd-rs-3","ratio":0.482,"compressUs":10.9,"decompressUs":4.04,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"markdown","n":5,"impl":"zstd-c-3","ratio":0.482,"compressUs":7.4,"decompressUs":3.24,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"markdown","n":5,"impl":"zstd-rs-3-dict","ratio":0.416,"compressUs":7.7,"decompressUs":2.26,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"markdown","n":5,"impl":"zstd-c-3-dict","ratio":0.412,"compressUs":5.5,"decompressUs":2.56,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"markdown","n":5,"impl":"zstd-rs-19-dict","ratio":0.375,"compressUs":128.4,"decompressUs":3.13,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"markdown","n":5,"impl":"zstd-c-19-dict","ratio":0.372,"compressUs":113.8,"decompressUs":3.1,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"markdown","n":5,"impl":"ruzstd-fastest","ratio":0.623,"compressUs":27.2,"decompressUs":5.71,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ws-json","n":9,"impl":"zstd-rs-1","ratio":0.195,"compressUs":19.4,"decompressUs":7.45,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ws-json","n":9,"impl":"zstd-c-1","ratio":0.195,"compressUs":10.6,"decompressUs":4.71,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ws-json","n":9,"impl":"zstd-rs-3","ratio":0.196,"compressUs":23.5,"decompressUs":7.59,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ws-json","n":9,"impl":"zstd-c-3","ratio":0.196,"compressUs":15.8,"decompressUs":4.91,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ws-json","n":9,"impl":"zstd-rs-3-dict","ratio":0.185,"compressUs":29.6,"decompressUs":7.36,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ws-json","n":9,"impl":"zstd-c-3-dict","ratio":0.188,"compressUs":28.9,"decompressUs":4.24,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ws-json","n":9,"impl":"zstd-rs-19-dict","ratio":0.173,"compressUs":1477.3,"decompressUs":7.59,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ws-json","n":9,"impl":"zstd-c-19-dict","ratio":0.172,"compressUs":1181.4,"decompressUs":4.6,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"ws-json","n":9,"impl":"ruzstd-fastest","ratio":0.249,"compressUs":68,"decompressUs":22.87,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-inc","n":30,"impl":"zstd-rs-1","ratio":0.811,"compressUs":4.1,"decompressUs":1.85,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-inc","n":30,"impl":"zstd-c-1","ratio":0.815,"compressUs":4.1,"decompressUs":1.87,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-inc","n":30,"impl":"zstd-rs-3","ratio":0.804,"compressUs":4.4,"decompressUs":1.88,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-inc","n":30,"impl":"zstd-c-3","ratio":0.808,"compressUs":4.2,"decompressUs":1.87,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-inc","n":30,"impl":"zstd-rs-3-dict","ratio":0.429,"compressUs":1.4,"decompressUs":0.79,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-inc","n":30,"impl":"zstd-c-3-dict","ratio":0.452,"compressUs":1,"decompressUs":0.5,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-inc","n":30,"impl":"zstd-rs-19-dict","ratio":0.411,"compressUs":20.5,"decompressUs":0.75,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-inc","n":30,"impl":"zstd-c-19-dict","ratio":0.414,"compressUs":27.5,"decompressUs":0.43,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-inc","n":30,"impl":"ruzstd-fastest","ratio":0.96,"compressUs":14.1,"decompressUs":0.76,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-snap","n":3,"impl":"zstd-rs-1","ratio":0.129,"compressUs":36.5,"decompressUs":14.55,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-snap","n":3,"impl":"zstd-c-1","ratio":0.128,"compressUs":21.7,"decompressUs":9.11,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-snap","n":3,"impl":"zstd-rs-3","ratio":0.122,"compressUs":40.8,"decompressUs":14.93,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-snap","n":3,"impl":"zstd-c-3","ratio":0.122,"compressUs":26.4,"decompressUs":9.31,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-snap","n":3,"impl":"zstd-rs-3-dict","ratio":0.116,"compressUs":46.4,"decompressUs":14.57,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-snap","n":3,"impl":"zstd-c-3-dict","ratio":0.117,"compressUs":32.8,"decompressUs":9.02,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-snap","n":3,"impl":"zstd-rs-19-dict","ratio":0.108,"compressUs":3518.8,"decompressUs":15.83,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-snap","n":3,"impl":"zstd-c-19-dict","ratio":0.107,"compressUs":3638.6,"decompressUs":11.43,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"yjs-snap","n":3,"impl":"ruzstd-fastest","ratio":0.151,"compressUs":133.9,"decompressUs":38.83,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"file-chunk","n":18,"impl":"zstd-rs-1","ratio":0.932,"compressUs":67.2,"decompressUs":5.6,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"file-chunk","n":18,"impl":"zstd-c-1","ratio":0.938,"compressUs":29,"decompressUs":3.34,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"file-chunk","n":18,"impl":"zstd-rs-3","ratio":0.93,"compressUs":73.5,"decompressUs":4.71,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"file-chunk","n":18,"impl":"zstd-c-3","ratio":0.931,"compressUs":45.7,"decompressUs":2.8,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"file-chunk","n":18,"impl":"zstd-rs-3-dict","ratio":0.93,"compressUs":109.6,"decompressUs":4.86,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"file-chunk","n":18,"impl":"zstd-c-3-dict","ratio":0.931,"compressUs":120.6,"decompressUs":2.6,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"file-chunk","n":18,"impl":"zstd-rs-19-dict","ratio":0.922,"compressUs":1251.3,"decompressUs":8.72,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"file-chunk","n":18,"impl":"zstd-c-19-dict","ratio":0.922,"compressUs":1130.2,"decompressUs":5.81,"source":"docs/BENCHMARKS.md"}
+{"table":"native","platform":"Apple M-series arm64","class":"file-chunk","n":18,"impl":"ruzstd-fastest","ratio":0.937,"compressUs":465.9,"decompressUs":15.3,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"chat","n":49,"impl":"zstd-rs decoding C-3","ratio":0.851,"compressUs":4.2,"decompressUs":2.22,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"chat","n":49,"impl":"ruzstd decoding C-3","ratio":0.851,"compressUs":4.2,"decompressUs":3.47,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"chat","n":49,"impl":"zstd-c-3","ratio":0.851,"compressUs":4.2,"decompressUs":2.22,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"chat","n":49,"impl":"zstd-rs decoding C-3-dict","ratio":0.349,"compressUs":0.7,"decompressUs":0.49,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"chat","n":49,"impl":"zstd-c-3-dict","ratio":0.349,"compressUs":0.7,"decompressUs":0.34,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"markdown","n":5,"impl":"zstd-rs decoding C-3","ratio":0.482,"compressUs":7.3,"decompressUs":4.08,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"markdown","n":5,"impl":"ruzstd decoding C-3","ratio":0.482,"compressUs":7.3,"decompressUs":9.13,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"markdown","n":5,"impl":"zstd-c-3","ratio":0.482,"compressUs":7.4,"decompressUs":3.24,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"markdown","n":5,"impl":"zstd-rs decoding C-3-dict","ratio":0.412,"compressUs":5.5,"decompressUs":3.17,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"markdown","n":5,"impl":"zstd-c-3-dict","ratio":0.412,"compressUs":5.5,"decompressUs":2.56,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"ws-json","n":9,"impl":"zstd-rs decoding C-3","ratio":0.196,"compressUs":15.9,"decompressUs":7.52,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"ws-json","n":9,"impl":"ruzstd decoding C-3","ratio":0.196,"compressUs":15.8,"decompressUs":22.85,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"ws-json","n":9,"impl":"zstd-c-3","ratio":0.196,"compressUs":15.8,"decompressUs":4.91,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"ws-json","n":9,"impl":"zstd-rs decoding C-3-dict","ratio":0.188,"compressUs":28.7,"decompressUs":7.03,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"ws-json","n":9,"impl":"zstd-c-3-dict","ratio":0.188,"compressUs":28.9,"decompressUs":4.24,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"yjs-inc","n":30,"impl":"zstd-rs decoding C-3","ratio":0.808,"compressUs":4.2,"decompressUs":1.88,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"yjs-inc","n":30,"impl":"ruzstd decoding C-3","ratio":0.808,"compressUs":4.2,"decompressUs":3.66,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"yjs-inc","n":30,"impl":"zstd-c-3","ratio":0.808,"compressUs":4.2,"decompressUs":1.87,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"yjs-inc","n":30,"impl":"zstd-rs decoding C-3-dict","ratio":0.452,"compressUs":1,"decompressUs":0.83,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"yjs-inc","n":30,"impl":"zstd-c-3-dict","ratio":0.452,"compressUs":1,"decompressUs":0.5,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"yjs-snap","n":3,"impl":"zstd-rs decoding C-3","ratio":0.122,"compressUs":26.4,"decompressUs":14.76,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"yjs-snap","n":3,"impl":"ruzstd decoding C-3","ratio":0.122,"compressUs":26.3,"decompressUs":37.42,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"yjs-snap","n":3,"impl":"zstd-c-3","ratio":0.122,"compressUs":26.4,"decompressUs":9.31,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"yjs-snap","n":3,"impl":"zstd-rs decoding C-3-dict","ratio":0.117,"compressUs":31.9,"decompressUs":14.46,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"yjs-snap","n":3,"impl":"zstd-c-3-dict","ratio":0.117,"compressUs":32.8,"decompressUs":9.02,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"file-chunk","n":18,"impl":"zstd-rs decoding C-3","ratio":0.931,"compressUs":45.8,"decompressUs":5.12,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"file-chunk","n":18,"impl":"ruzstd decoding C-3","ratio":0.931,"compressUs":45.8,"decompressUs":13.93,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"file-chunk","n":18,"impl":"zstd-c-3","ratio":0.931,"compressUs":45.7,"decompressUs":2.8,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"file-chunk","n":18,"impl":"zstd-rs decoding C-3-dict","ratio":0.931,"compressUs":120.7,"decompressUs":4.77,"source":"docs/BENCHMARKS.md"}
+{"table":"decode","platform":"Apple M-series arm64","class":"file-chunk","n":18,"impl":"zstd-c-3-dict","ratio":0.931,"compressUs":120.6,"decompressUs":2.6,"source":"docs/BENCHMARKS.md"}

@@ -1,0 +1,8 @@
+{
+  "name": "zstd-rs",
+  "accent": { "light": "#b03a0b", "dark": "#fb923c" },
+  "mark": {
+    "light": { "bars": "#6E59A5", "diagonal": "#b03a0b", "chevrons": "#b03a0b" },
+    "dark": { "bars": "#9B87F5", "diagonal": "#fb923c", "chevrons": "#fb923c" }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://github.com/Avarok-Cybersecurity/avarok-map/schema/project-manifest.schema.json",
+  "name": "zstd-rs",
+  "headline": "Zstandard (RFC 8878) in pure Rust: a compressor and a decompressor, no_std and wasm32-ready, with dictionaries.",
+  "category": "performance",
+  "status": "launched",
+  "logo": "assets/mark-ondark.svg",
+  "site": "https://zstd-rs.avarok.net",
+  "packages": [{ "registry": "crates.io", "name": "zstd-rs" }]
+}
