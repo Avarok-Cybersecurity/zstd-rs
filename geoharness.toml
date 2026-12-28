@@ -62,6 +62,7 @@ mainSelector = "main"
 "/docs/design/" = ["docs/DESIGN.md"]
 "/docs/compat/" = ["docs/COMPAT.md"]
 "/docs/benchmarks/" = ["docs/BENCHMARKS.md"]
+"/docs/announcing-0.1.0/" = ["docs/announcing-0.1.0.md"]
 
 # Cloudflare injects the Web Analytics beacon on avarok.net; admit it in the CSP instead of failing
 # on it (the choice geo.avarok.net makes on the same zone).
@@ -77,4 +78,4 @@ routes = ["/"]
 
 [[llms.sections]]
 title = "Docs"
-routes = ["/docs/", "/docs/design/", "/docs/compat/", "/docs/benchmarks/"]
+routes = ["/docs/", "/docs/design/", "/docs/compat/", "/docs/benchmarks/", "/docs/announcing-0.1.0/"]
