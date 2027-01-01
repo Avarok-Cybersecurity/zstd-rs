@@ -61,6 +61,7 @@ mainSelector = "main"
 "/docs/" = ["docs/*.md"]
 "/docs/design/" = ["docs/DESIGN.md"]
 "/docs/compat/" = ["docs/COMPAT.md"]
+"/docs/dependencies/" = ["docs/DEPENDENCIES.md"]
 "/docs/benchmarks/" = ["docs/BENCHMARKS.md"]
 
 # Cloudflare injects the Web Analytics beacon on avarok.net; admit it in the CSP instead of failing

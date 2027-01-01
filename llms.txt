@@ -18,7 +18,7 @@ Companion crate: zstd-rs-exec (ThreadPool executor for the parallel job API)
 ## Install
 
     [dependencies]
-    zstd-rs = "0.1"
+    zstd-rs = "=0.1.0"
 
 ## Features
 

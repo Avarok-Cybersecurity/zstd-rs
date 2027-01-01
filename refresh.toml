@@ -21,7 +21,7 @@ migration = [
   "# Cargo.toml (the API is zstd-rs's own: see Quick start)",
   " [dependencies]",
   "- zstd = \"0.13\"",
-  "+ zstd-rs = \"0.1\"",
+  "+ zstd-rs = \"=0.1.0\"",
 ]
 
 # Every number below is computed from bench/published/0.1.0.jsonl, which scripts/bench-tables.mjs
