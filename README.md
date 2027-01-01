@@ -53,10 +53,10 @@ change to the API below; it is zstd-rs's own, not a copy of the bindings':
 ```diff
  [dependencies]
 - zstd = "0.13"
-+ zstd-rs = "0.1"
++ zstd-rs = "=0.1.0"
 ```
 
-Compress and decompress:
+The pin is exact, so no later version reaches you before you choose it. Compress and decompress:
 
 ```rust
 use zstd_rs::{CompressionConfig, Compressor, Decompressor};
@@ -145,6 +145,7 @@ lz4_flex: [docs/BENCHMARKS.md](docs/BENCHMARKS.md).
 | Compression levels | -7 to 22 | `Fastest` only | -7 to 22 |
 | Dictionary frames (this corpus) | encodes and decodes | could not decode (`UninitializedHuffmanTable`) | encodes and decodes |
 | Builds for `wasm32-unknown-unknown` | yes, 0 imports | yes (in the V8 table) | not for this target |
+| [dependencies](docs/DEPENDENCIES.md), all levels | 0 | 1 | not a registry package, not counted |
 | Speed (native, this corpus) | reference point | 2.8-7x slower level-1 compression, 1.6-3x slower decoding | faster on large frames, close on small ones |
 
 ## What this does not prove

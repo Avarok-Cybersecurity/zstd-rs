@@ -8,6 +8,8 @@ All notable changes to this project are documented here. The format follows
 
 ### Documentation
 
+- Every shown install line pins the exact version, and [docs/DEPENDENCIES.md](docs/DEPENDENCIES.md) counts the
+  dependencies on all levels beside those of ruzstd. CI checks the pins.
 - Project website at <https://zstd-rs.avarok.net>; the full benchmark tables moved to
   [docs/BENCHMARKS.md](docs/BENCHMARKS.md), with [docs/COMPAT.md](docs/COMPAT.md) and
   [docs/DESIGN.md](docs/DESIGN.md) added.
